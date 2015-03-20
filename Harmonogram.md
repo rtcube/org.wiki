@@ -1,0 +1,7 @@
+1. **23 marca 2015** Utworzenie maszyny wirtualnej w celu łatwej komunikacji z węzłami obliczeniowymi. Uruchomienie i skonfigurowanie środowiska developerskiego – repozytorium kodu, środowisko uruchomieniowe, narzędzia testowe
+2. **6 kwietnia 2015** Stworzenie ogólnego projektu systemu i zaimplementowanie szkieletów głównych elementów systemu
+3. **27 kwietnia 2015** Zaimplementowanie generatora danych testowych, opracowanie i implementacja protokołu komunikacji pomiędzy częściami systemu, opracowanie i implementacja protokołu komunikacji z systemem oraz języka zapytań do systemu. Częściowa implementacja funkcjonalności węzła obliczeniowego po stronie karty graficznej oraz agregacji wyniku w głównym serwerze
+4. **18 maja 2015** Zaimplementowanie  i zintegrowanie wszystkich części systemu w wersji Alpha (możliwe niestabilne działanie)
+5. **1 czerwca 2015** Ustabilizowanie pracy systemu, testy wydajnościowe i stworzenie dokumentacji końcowej systemu
+
+Przedstawiony harmonogram zawiera ogólne punkty ze względu na badawczy charakter projektu i potrzebę prototypowania wielu elementów systemu i proponowanych rozwiązań. Każdy punkt będzie podzielony na mniejsze zadania i rozdzielony między członków zespołu.
