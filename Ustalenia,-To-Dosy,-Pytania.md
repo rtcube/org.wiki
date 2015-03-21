@@ -5,7 +5,7 @@
 - pamięć równo podzielona na hash i wartości (te same trzymane razem)
 - serwer wysyła wiersz po wierszu po kolei
 - przy tworzeniu: stałe wymiary i ich wartości (czas też), oraz miary
-- miary jako inty
+- miary jako inty (JL: Czy obsługa floatów jest problemem? Myślę że mogą być użyteczne, ale nie wybitnie.)
 - przy tworzeniu kostki timestamp startu
 - jak pamięci nie starczy error do serwera
 - czasy jako ms od rozpoczęcia eksperymentu
